@@ -1,0 +1,2 @@
+# Introdução
+Adicionar vários conhecimentos de arquivos de configuração do sistema em um único lugar, reduzindo o gasto operacional para soluções triviais que demandam tempo tais como: tratamentos de exceções, instalações de dependências, atualizações do sistema.
