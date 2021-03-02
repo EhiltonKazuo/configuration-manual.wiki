@@ -90,3 +90,26 @@ Caso não exista o \[push] na configuração. Adicione o trecho abaixo.
 ```
 
 Propósito: serve para deixar por padrão a flag --follows-tags quando ir ao repositório remoto.
+
+## Padronização dos commits ([Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0-beta.4/))
+Formato:
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer]
+```
+Ex: feat: add user authentication
+
+[Type](https://github.com/commitizen/conventional-commit-types/blob/master/index.json) :
+* build: mudanças que afetam o sistema da build ou dependências externas (gulp, broccoli, npm)
+* ci : mudanças de arquivos e scrips de configuração (Travis, Circle, BrowserStack, SauceLabs)
+* chore : outras mudanças que não modificam os arquivos src ou de teste (adição de uma biblioteca no npm)
+* docs : alterações apenas na documentação
+* feat : adição de um novo recurso
+* fix : correção de um bug
+* perf : uma mudança no código que melhora o desempenho
+* refactor : alteração de um código que não corrija um bug e nem adiciona um recurso
+* style : mudanças que não afetam o significado do código (espaço em branco, formatação, ponto e virgula ausente, etc)
+* test : adição de testes ausentes ou corrigir os existentes 
